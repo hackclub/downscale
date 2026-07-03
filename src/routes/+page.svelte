@@ -133,6 +133,9 @@
 <div class="relative min-h-[calc(100vh-20px)] w-full bg-p-navy overflow-hidden">
 	<Particles density={20} maxSpeed={3} />
 	<Particles density={3} minSpeed={2} maxSpeed={4} z={1} twColor="--color-p-gray" />
+	<p class="absolute top-3 left-3 z-10 max-w-[calc(100vw-1.5rem)] text-[10px] text-p-gray">
+		Downscale for clubs is sponsored by Jared
+	</p>
 	<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
 		<div class="relative mb-16 w-max mx-auto">
 			<img
