@@ -29,6 +29,7 @@
 	},
 	"dependencies": {
 		"@sveltejs/adapter-node": "^5.4.0",
+		"@sveltejs/adapter-vercel": "^6.3.5",
 		"gsap": "^3.13.0",
 		"mdsvex": "^0.12.7",
 		"rehype-slug": "^6.0.0"
